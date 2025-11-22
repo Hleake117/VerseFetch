@@ -1,0 +1,63 @@
+[
+  {
+    "id": "mandela-1",
+    "type": "quote",
+    "text": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": "einstein-1",
+    "type": "quote",
+    "text": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+    "author": "Albert Einstein"
+  },
+  {
+    "id": "roosevelt-1",
+    "type": "quote",
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Eleanor Roosevelt"
+  },
+  {
+    "id": "churchill-1",
+    "type": "quote",
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill"
+  },
+  {
+    "id": "jobs-1",
+    "type": "quote",
+    "text": "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": "gandhi-1",
+    "type": "quote",
+    "text": "Be the change that you wish to see in the world.",
+    "author": "Mahatma Gandhi"
+  },
+  {
+    "id": "keller-1",
+    "type": "quote",
+    "text": "Character cannot be developed in ease and quiet. Only through experience of trial and suffering can the soul be strengthened.",
+    "author": "Helen Keller"
+  },
+  {
+    "id": "disney-1",
+    "type": "quote",
+    "text": "All our dreams can come true, if we have the courage to pursue them.",
+    "author": "Walt Disney"
+  },
+  {
+    "id": "king-1",
+    "type": "quote",
+    "text": "The time is always right to do what is right.",
+    "author": "Martin Luther King Jr."
+  },
+  {
+    "id": "franklin-1",
+    "type": "quote",
+    "text": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+    "author": "Benjamin Franklin"
+  }
+]
+

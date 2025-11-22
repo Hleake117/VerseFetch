@@ -1,0 +1,118 @@
+.verse-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 700px;
+  width: 100%;
+  animation: fadeIn 0.5s ease-in;
+  position: relative;
+  overflow: hidden;
+}
+
+.verse-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.verse-card.bible::before {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.verse-card.quote::before {
+  background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+}
+
+.verse-card.verse-of-day::before {
+  background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+  height: 6px;
+}
+
+.verse-date {
+  text-align: center;
+  color: #764ba2;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.verse-type-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.verse-card.quote .verse-type-badge {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.verse-text {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 30px;
+  font-style: italic;
+  text-align: center;
+}
+
+.verse-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.verse-reference {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.verse-translation {
+  font-size: 0.9rem;
+  color: #666;
+  font-style: italic;
+}
+
+.verse-author {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f5576c;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .verse-card {
+    padding: 30px 20px;
+  }
+
+  .verse-text {
+    font-size: 1.2rem;
+  }
+}
+
